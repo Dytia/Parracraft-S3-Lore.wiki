@@ -1,0 +1,1 @@
+![](https://github.com/Dytia/Parracraft-S3-Lore/blob/main/SGA.png)
