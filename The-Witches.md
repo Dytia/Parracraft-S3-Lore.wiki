@@ -1,1 +1,13 @@
-The Witches is a British children's dark fantasy novel by the British writer Roald Dahl. The story is set partly in Norway and partly in England, and features the experiences of a young English boy and his Norwegian grandmother in a world where child-hating societies of witches secretly exist in every country. The witches are ruled by the extremely vicious and powerful Grand High Witch, who arrives in England to organize her plan to turn all of the children in England into mice. 
+The Witches are two, well, witches, that live alongside the Baird in the Safe Haven. Their names are Hannah and Lily.
+
+# Hannah
+Hannah is the more experienced of the two, having read some of her parents' magic books that were lying around. At one point, she forefully took a wand and decided that it is hers, which is the main reason why she eventually gets banished from (insert magic folk's town name).
+(need more details)
+
+# Lily
+Lily, although older than Hannah, is less experienced with magic. She is only a witch from her mothers side, her father was human. 
+
+Her Mother and father lived in secret, as it was against the rules of the (insert name of magic folk) to fall for a human. When Emily was 13 years old, the (insert magic folk name) found out about the secret relationship and tried to attack them. In an effort to save Lily, her parents fought against the guards of the (insert town name). This gets them both killed. Lily manages to escape and then lives her life as a loner until she meets Hannah.
+
+# The Encounter
+(story of how the two met)
