@@ -1,4 +1,4 @@
-The Witches are two, well, witches, that live alongside the Baird in the [Safe Haven](https://github.com/Dytia/Parracraft-S3-Lore/wiki/The-Safe-Haven), which resides north of the Heart Lake. Their names are Hannah and Lily.
+The Witches are two, well, witches, that live alongside the Baird in the [Safe Haven](https://github.com/Dytia/Parracraft-S3-Lore/wiki/The-Safe-Haven), which resides north of the [Heart Lake](https://github.com/Dytia/Parracraft-S3-Lore/wiki/The-Heart-Lake). Their names are Hannah and Lily.
 
 # Hannah
 Hannah is the more experienced of the two, having read some of her parents' magic books that were lying around. At one point, she forefully took a wand and decided that it is hers, which is the main reason why she eventually gets banished from (insert magic folk's town name).
