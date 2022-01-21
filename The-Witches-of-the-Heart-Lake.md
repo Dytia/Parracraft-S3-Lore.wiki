@@ -2,6 +2,9 @@ The Witches are two, well, witches, that live alongside the Baird in the Safe Ha
 
 # Hannah
 Hannah is the more experienced of the two, having read some of her parents' magic books that were lying around. At one point, she forefully took a wand and decided that it is hers, which is the main reason why she eventually gets banished from (insert magic folk's town name).
+
+At a young age, Hannah got hit by an accidentally fired curse. From that day forward, she has been unable to talk. Lily and her can communicate telepathically and Lily represents her when she wants to talk with other people.
+
 (need more details)
 
 # Lily
