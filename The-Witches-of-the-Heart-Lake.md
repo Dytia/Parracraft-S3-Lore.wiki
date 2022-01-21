@@ -15,7 +15,7 @@ Her Mother and father lived in secret, as it was against the rules of the (inser
 # The Encounter
 After having wandered the lands on her own, Lily eventually ended up in a small forest. She did not have a home, but instead slept under a different tree each night. Her mental state was obviously in a bad state, as she hadn't had any human contact since her parents died.
 
-One day, Hannah by chance wandered the same forest that Lily had settled in, and stumbled across Lily, who at that moment had been crying. She carefully approched her and, after some comforting, helps her to her feet. Hannah, who had built herself a house on the edge of the woods, invited her to stay with her there. Eventually Lily opens up to her and starts to feel more comfortable.
+One day, Hannah by chance wandered the same forest that Lily had settled in, and stumbled across Lily, who at that moment had been crying. She carefully approched her and, after some comforting, helps her to her feet. Hannah, who had built herself a house on the edge of the woods, invited her to stay with her there. Eventually Lily opened up to her and started to feel more comfortable.
 
 # Life in the house (need better name here)
 A couple months after the Encounter, Lily fully settled in and they became close friends. It was at that time that Hannah found out that Lily is a part-witch. (need some explanation on how lily gets a wand here, maybe spell in book or maybe find or maybe hannah stole multiple?). Hannah and Lily then started to practice the spells out of the stolen books every day. Hannah obviously did better in this as she is a full witch, and therefore devoted lots of her time to help Lily master them. Lily is pretty clumsy and developed a tendency to accidentally freeze random things.
