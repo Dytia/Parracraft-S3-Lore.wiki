@@ -14,3 +14,6 @@ Her Mother and father lived in secret, as it was against the rules of the (inser
 
 # The Encounter
 (story of how the two met)
+
+# The Meetup with the Baird
+(story of how they ended up there)
