@@ -12,7 +12,7 @@ Welcome to the Parracraft-S3-Lore wiki!
   * [The Baird](https://github.com/Dytia/Parracraft-S3-Lore/wiki/The-Baird)
   * [The Witches](https://github.com/Dytia/Parracraft-S3-Lore/wiki/The-Witches-of-the-Heart-Lake)
   ### Neutrals
-  [Wandering Trader](https://github.com/Dytia/Parracraft-S3-Lore/wiki/Wandering-Trader)
+  * [Wandering Trader](https://github.com/Dytia/Parracraft-S3-Lore/wiki/Wandering-Trader)
   ### Bad peeps
   * stuff here
 ## Major events
